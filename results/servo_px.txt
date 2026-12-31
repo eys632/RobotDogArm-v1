@@ -1,0 +1,8 @@
+known-pose IK [ 0.78241068 -0.64711142  0.61566619] 0.0006017940385410729
+alignment 3.701999999999814 0.0012565822179022531 -0.03510110437261049
+walk max error=0.0008m, min base height=0.2595m, bilateral fraction=1.000, support collision=False
+base dx=0.0000m, base height=0.2595m
+cube rise=0.0585m, center error=0.0008m, final L/R contacts=[1, 1], walk criterion=False
+Saved 3751 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/servo_pick_pick.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+GUARD: completed
+STAGE pick completed True holding True PASS True

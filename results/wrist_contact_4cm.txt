@@ -1,0 +1,8 @@
+nominal support (0.01314286951805778, 'palm', 4, 0.5833333333333333) cube (0.0, 'right_pad', 0, 0.0) contacts {}
+px support (0.012893854193056635, 'palm', 4, 0.5833333333333333) cube (0.0, 'palm', 0, 0.18333333333333332) contacts {}
+nx support (0.0, 'palm', 4, 0.5833333333333333) cube (0.0, 'left_pad', 0, 0.05) contacts {}
+py support (0.0, 'right_pad', 4, 1.0) cube (0.0, 'right_pad', 0, 0.06666666666666667) contacts {}
+ny support (0.0, 'left_pad', 4, 0.5833333333333333) cube (0.0, 'palm', 0, 0.13333333333333333) contacts {}
+pz support (0.0, 'left_pad', 4, 0.8333333333333333) cube (0.0, 'left_pad', 0, 0.0) contacts {}
+nz support (0.0, 'palm', 4, 0.75) cube (0.0, 'palm', 0, 0.016666666666666666) contacts {}
+POSITIVE_CONTROL [('', 'test_support', -0.02299999999999989), ('palm', 'test_support', -0.03085067189852947), ('palm', 'test_support', -0.030594899495853693), ('palm', 'test_support', -0.02947724778409632)] distance 0.0

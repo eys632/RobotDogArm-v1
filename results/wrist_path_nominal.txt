@@ -1,0 +1,9 @@
+known-pose IK [ 0.8 -0.7  0.7  0. ] (0.0, 0.0)
+PREFLIGHT sampled path only; no clearance guarantee
+ABORT 3.904 pickup support collision center error 0.016978987402761297
+walk max error=0.0000m, min base height=infm, bilateral fraction=0.000, support collision=True
+base dx=0.0000m, base height=0.2602m
+cube rise=-0.0001m, center error=0.0169m, final L/R contacts=[0, 0], walk criterion=False
+Saved 1951 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/wrist_path_pick_pick.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+GUARD: pickup support collision
+STAGE pick completed False holding False PASS False

@@ -1,0 +1,2 @@
+IK solution None error (0.02200605483243702, 4.302905395918433e-05)
+IK target not solved; simulation stopped

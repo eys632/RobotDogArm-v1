@@ -1,0 +1,14 @@
+OFFSET=0,0,0
+EXIT=0
+cube rise=0.0317m, center error=0.0792m, final L/R contacts=[0, 0], walk criterion=True
+Saved 14001 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/feedback_retreat.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.16392565 0.59262751 0.41589219] speed 4.4050450099205655e-09 on target True finger contact False PASS True
+PLACEMENT TRACE {'first_time': 17.450000000001207, 'first_speed': 0.035483938632386317, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: completed
+OFFSET=0,-0.03,0
+EXIT=1
+cube rise=-0.3643m, center error=0.4671m, final L/R contacts=[0, 0], walk criterion=True
+Saved 14001 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/feedback_retreat.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.21205179 0.49698047 0.01989224] speed 7.557252524679714e-16 on target False finger contact False PASS False
+PLACEMENT TRACE {'first_time': 16.692000000001627, 'first_speed': 0.0971525842673301, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: completed

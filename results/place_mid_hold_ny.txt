@@ -1,0 +1,31 @@
+known-pose IK [ 0.78294721 -0.7541944   0.79530445 -0.04033371] (0.00030910077882916043, 0.0007763420220926395)
+PREFLIGHT sampled path only; no clearance guarantee
+alignment 4.701999999999704 0.0016318176889655834 -0.000140128594945145
+PATH GOAL [1.066  0.478  0.4195] [1.06446098 0.47549862 0.41497907]
+PATH candidate 0.03 failure ('IK', 0.03, (0.004671333856554318, 0.0030585583851099607))
+PATH candidate 0.02 failure ('IK', 0.02, (0.0031862333802021416, 0.0007850146701001703))
+PATH candidate 0.01 failure None
+HIGH PLAN 0.01
+PATH GOAL [1.064  0.476  0.4195] [1.06228044 0.47300468 0.41765782]
+PATH candidate 0.03 failure ('IK', 0.03, (0.002648068031932216, 0.0010522604926474777))
+PATH candidate 0.02 failure None
+REPOSITION PLAN 0.02
+PATH GOAL [1.064  0.476  0.4195] [1.06225164 0.47300424 0.41945851]
+PATH candidate 0.03 failure ('IK', 0.03, (0.0038814528030817743, 0.0032595692720446823))
+PATH candidate 0.02 failure ('IK', 0.02, (0.002376982857451141, 0.0007931114123793659))
+PATH candidate 0.01 failure None
+MID PLAN 0.01
+MID REL START (array([3.46820266e-03, 3.34406551e-05, 5.90691444e-05]), array([[ 9.99999597e-01, -3.23823249e-07, -8.97505066e-04],
+       [ 1.92190922e-07,  9.99999989e-01, -1.46664799e-04],
+       [ 8.97505104e-04,  1.46664568e-04,  9.99999586e-01]]))
+MID REL END (array([ 0.00354249,  0.00026624, -0.00522627]), array([[ 9.99999999e-01, -5.24856040e-07, -3.91822491e-05],
+       [ 5.20938319e-07,  9.99999995e-01, -9.99870901e-05],
+       [ 3.91823014e-05,  9.99870696e-05,  9.99999994e-01]]))
+walk max error=0.0058m, min base height=0.2413m, bilateral fraction=0.990, support collision=False
+base dx=0.8474m, base height=0.2576m
+cube rise=-0.0900m, center error=0.0063m, final L/R contacts=[1, 1], walk criterion=True
+Saved 16001 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/place_mid_hold_probe_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.06333569 0.4743211  0.42435542] speed 0.0008878233818354364 on target False finger contact True PASS False
+PLACEMENT TRACE {'first_time': None, 'first_speed': None, 'pre_release': False, 'robot_hit': False, 'hit_names': None}
+GUARD: relative diagnostic stop
+STAGE place completed False holding False PASS False

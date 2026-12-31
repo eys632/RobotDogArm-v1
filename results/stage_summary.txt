@@ -1,0 +1,15 @@
+STAGE=pick
+EXIT=0
+PLACEMENT TRACE {'first_time': None, 'first_speed': None, 'pre_release': False, 'robot_hit': False, 'hit_names': None}
+GUARD: completed
+STAGE pick completed True holding True PASS True
+STAGE=carry
+EXIT=0
+PLACEMENT TRACE {'first_time': None, 'first_speed': None, 'pre_release': False, 'robot_hit': False, 'hit_names': None}
+GUARD: completed
+STAGE carry completed True holding True PASS True
+STAGE=place
+EXIT=0
+PLACEMENT TRACE {'first_time': 17.850000000000986, 'first_speed': 0.051802008957639985, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: completed
+STAGE place completed True holding False PASS True

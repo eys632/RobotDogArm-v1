@@ -1,0 +1,10 @@
+known-pose IK [ 0.8 -0.7  0.7  0. ] (0.0, 0.0)
+PREFLIGHT sampled path only; no clearance guarantee
+HIT [(60, 'arm_fore', '', 65, 'support_body', 'test_support', 0.0009993164936915842), (60, 'arm_fore', '', 65, 'support_body', 'test_support', 0.0009993164936915842), (64, 'test_cube', 'cube_geom', 65, 'support_body', 'test_support', -0.00010809661956519548), (64, 'test_cube', 'cube_geom', 65, 'support_body', 'test_support', -0.00010788633008066585), (64, 'test_cube', 'cube_geom', 65, 'support_body', 'test_support', -0.00010762014134125865), (64, 'test_cube', 'cube_geom', 65, 'support_body', 'test_support', -0.000107409851856729)] q [ 0.80015745 -0.63340534  0.62757373  0.0885484 ] cmd [ 0.79976965 -0.6962855   0.61948627  0.07785791]
+ABORT 3.904 pickup support collision center error 0.016978987402761297
+walk max error=0.0000m, min base height=infm, bilateral fraction=0.000, support collision=True
+base dx=0.0000m, base height=0.2602m
+cube rise=-0.0001m, center error=0.0169m, final L/R contacts=[0, 0], walk criterion=False
+Saved 1951 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/wrist_path_diag2_pick.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+GUARD: pickup support collision
+STAGE pick completed False holding False PASS False

@@ -1,0 +1,12 @@
+known-pose IK [ 0.8 -0.7  0.7  0. ] (0.0, 0.0)
+PREFLIGHT sampled path only; no clearance guarantee
+alignment 4.701999999999704 0.0021494772132604344 0.000486303487335046
+RELEASE True 0.00027903876173117717 0.0003716147332891902 [0.00033214 0.00016668 0.02524487] [0.03  0.014 0.005]
+walk max error=0.0055m, min base height=0.2413m, bilateral fraction=0.996, support collision=False
+base dx=0.8461m, base height=0.2580m
+cube rise=-0.0954m, center error=0.1955m, final L/R contacts=[0, 0], walk criterion=True
+Saved 11501 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/wrist_pi_place_slow_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.06615003 0.47810777 0.41889224] speed 1.3311925640749672e-09 on target True finger contact False PASS True
+PLACEMENT TRACE {'first_time': 19.010000000000343, 'first_speed': 0.04099185304468942, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: completed
+STAGE place completed True holding False PASS True

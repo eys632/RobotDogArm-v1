@@ -1,0 +1,35 @@
+OFFSET=0,0,0
+IK solution [0.8 0.  0.  0. ] error (0.0, 0.0)
+RELEASE True 0.00014649656025928173 0.006024847713910751 [-0.00602277  0.00015815  0.02498812] [0.03  0.014 0.005]
+walk max error=0.0125m, min base height=0.2415m, bilateral fraction=0.994, support collision=False
+base dx=1.0016m, base height=0.2580m
+cube rise=0.0317m, center error=0.0764m, final L/R contacts=[0, 0], walk criterion=True
+Saved 10501 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/wrist_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.16289014 0.59113511 0.41589224] speed 7.71105142541006e-10 on target True finger contact False PASS True
+PLACEMENT TRACE {'first_time': 17.852000000000984, 'first_speed': 0.049041343373445435, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: completed
+EXIT=0
+OFFSET=-0.03,0,0
+IK solution [ 0.84959658  0.32253051 -0.6456421   0.32342328] error (0.0003249540450400267, 0.0003116821471635389)
+RELEASE True 0.0005434881121827378 0.018551923377912893 [-0.01150086 -0.01455693  0.02817568] [0.03  0.014 0.005]
+ABORT 19.5 release precondition failed True 0.0005434881121827378 0.018551923377912893
+walk max error=0.0263m, min base height=0.2415m, bilateral fraction=1.000, support collision=False
+base dx=1.0021m, base height=0.2586m
+cube rise=0.0350m, center error=0.0163m, final L/R contacts=[1, 1], walk criterion=True
+Saved 8750 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/wrist_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.17395072 0.57975012 0.41917568] speed 0.0005434881121827378 on target True finger contact True PASS False
+PLACEMENT TRACE {'first_time': 17.092000000001406, 'first_speed': 0.05323629199803361, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: release precondition failed
+EXIT=1
+OFFSET=0,-0.03,0
+IK solution [ 0.75188653 -0.33175816  0.66486487 -0.33367874] error (0.0008528333991730618, 0.0005720291255125187)
+RELEASE True 0.0007303354410215596 0.004843321737739215 [ 0.00224929 -0.00428934  0.03228381] [0.03  0.014 0.005]
+ABORT 19.7 target collision center error 0.013456459545484384
+walk max error=0.0281m, min base height=0.2415m, bilateral fraction=1.000, support collision=False
+base dx=1.0020m, base height=0.2583m
+cube rise=0.0252m, center error=0.0135m, final L/R contacts=[0, 1], walk criterion=True
+Saved 8849 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/wrist_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.19166783 0.577594   0.40923792] speed 0.05301955684961829 on target True finger contact True PASS False
+PLACEMENT TRACE {'first_time': 17.224000000001332, 'first_speed': 0.049030578461512736, 'pre_release': True, 'robot_hit': True, 'hit_names': [('target_support', 1), ('left_pad', 62)]}
+GUARD: target collision
+EXIT=1

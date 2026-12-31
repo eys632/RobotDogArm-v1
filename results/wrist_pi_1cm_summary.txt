@@ -1,0 +1,24 @@
+px 0.01,0,0 EXIT=0
+alignment 4.701999999999704 0.0014312209295242546 0.0005135457179026859
+GUARD: completed
+STAGE pick completed True holding True PASS True
+nx -0.01,0,0 EXIT=1
+ABORT 2.0 preflight: IK failed at height 0.040: (0.06660241930973806, 0.41937618829405887)
+GUARD: preflight: IK failed at height 0.040: (0.06660241930973806, 0.41937618829405887)
+STAGE pick completed False holding False PASS False
+py 0,0.01,0 EXIT=0
+alignment 4.701999999999704 0.002157185719148701 0.0006559103922640641
+GUARD: completed
+STAGE pick completed True holding True PASS True
+ny 0,-0.01,0 EXIT=0
+alignment 4.701999999999704 0.0007544691254365205 -0.0008616490550356071
+GUARD: completed
+STAGE pick completed True holding True PASS True
+pz 0,0,0.01 EXIT=0
+alignment 4.701999999999704 0.0013590560367116521 0.000625360665936929
+GUARD: completed
+STAGE pick completed True holding True PASS True
+nz 0,0,-0.01 EXIT=0
+alignment 4.701999999999704 0.00088242202879926 -0.0010035423656953452
+GUARD: completed
+STAGE pick completed True holding True PASS True

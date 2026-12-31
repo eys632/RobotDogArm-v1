@@ -1,0 +1,29 @@
+OFFSET=0,0,0
+walk max error=0.0124m, min base height=0.2415m, bilateral fraction=0.992, support collision=False
+base dx=1.0016m, base height=0.2580m
+cube rise=0.0317m, center error=0.0764m, final L/R contacts=[0, 0], walk criterion=True
+Saved 10501 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/guarded_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.16259533 0.59124584 0.41589217] speed 5.1152394923551646e-09 on target True finger contact False PASS True
+PLACEMENT TRACE {'first_time': 17.850000000000986, 'first_speed': 0.051802008957639985, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: completed
+EXIT=0
+OFFSET=0.03,0,0
+ABORT 7.502 grasp not established before walking center error 0.47966495456112873
+walk max error=0.0000m, min base height=infm, bilateral fraction=0.000, support collision=False
+base dx=0.0000m, base height=0.2596m
+cube rise=-0.3643m, center error=0.4797m, final L/R contacts=[0, 0], walk criterion=False
+Saved 2750 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/guarded_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [0.39774038 0.26613154 0.01989224] speed 7.44861848842943e-16 on target False finger contact False PASS False
+PLACEMENT TRACE {'first_time': None, 'first_speed': None, 'pre_release': False, 'robot_hit': False, 'hit_names': None}
+GUARD: grasp not established before walking
+EXIT=1
+OFFSET=0,-0.03,0
+ABORT 19.77 target collision center error 0.017789209584123784
+walk max error=0.0433m, min base height=0.2415m, bilateral fraction=1.000, support collision=False
+base dx=1.0030m, base height=0.2581m
+cube rise=0.0070m, center error=0.0178m, final L/R contacts=[0, 1], walk criterion=True
+Saved 8884 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/guarded_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.18744581 0.56151819 0.39109053] speed 0.008416851243655743 on target True finger contact True PASS False
+PLACEMENT TRACE {'first_time': 13.420000000001151, 'first_speed': 0.2106308876750373, 'pre_release': True, 'robot_hit': True, 'hit_names': [('target_support', 1), ('left_pad', 62)]}
+GUARD: target collision
+EXIT=1

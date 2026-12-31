@@ -1,0 +1,24 @@
+STAGE=pick
+EXIT=0
+walk max error=0.0076m, min base height=0.2595m, bilateral fraction=1.000, support collision=False
+base dx=0.0000m, base height=0.2595m
+cube rise=0.0990m, center error=0.0076m, final L/R contacts=[1, 1], walk criterion=False
+Saved 3751 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/stage_pick.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+GUARD: completed
+STAGE pick completed True holding True PASS True
+STAGE=carry
+EXIT=0
+walk max error=0.0125m, min base height=0.2415m, bilateral fraction=0.993, support collision=False
+base dx=1.0030m, base height=0.2584m
+cube rise=0.0974m, center error=0.0121m, final L/R contacts=[1, 1], walk criterion=True
+Saved 7750 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/stage_carry.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+GUARD: completed
+STAGE carry completed True holding True PASS True
+STAGE=place
+EXIT=0
+cube rise=0.0317m, center error=0.0764m, final L/R contacts=[0, 0], walk criterion=True
+Saved 11501 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/stage_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.16269785 0.59119714 0.41589221] speed 3.5500212175661544e-09 on target True finger contact False PASS True
+PLACEMENT TRACE {'first_time': 17.850000000000986, 'first_speed': 0.048450014234525184, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: completed
+STAGE place completed True holding False PASS True

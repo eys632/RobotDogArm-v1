@@ -1,0 +1,9 @@
+IK solution [ 0.75188653 -0.33175811  0.66486478 -0.33367869] error (0.0008528273821960974, 0.0005720267970743542)
+ABORT 7.502 grasp not established before walking center error 0.46857772919923424
+walk max error=0.0000m, min base height=infm, bilateral fraction=0.000, support collision=False
+base dx=0.0000m, base height=0.2596m
+cube rise=-0.3643m, center error=0.4686m, final L/R contacts=[0, 0], walk criterion=False
+Saved 2750 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/feedback_wide.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [0.24973958 0.3819046  0.01989224] speed 1.2433345691102124e-15 on target False finger contact False PASS False
+PLACEMENT TRACE {'first_time': None, 'first_speed': None, 'pre_release': False, 'robot_hit': False, 'hit_names': None}
+GUARD: grasp not established before walking

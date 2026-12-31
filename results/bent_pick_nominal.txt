@@ -1,0 +1,8 @@
+known-pose IK [ 0.8 -0.7  0.7] 0.0
+ABORT 7.502 grasp not established before walking center error 0.01618177119360909
+walk max error=0.0000m, min base height=infm, bilateral fraction=0.000, support collision=False
+base dx=0.0000m, base height=0.2595m
+cube rise=0.0474m, center error=0.0162m, final L/R contacts=[1, 1], walk criterion=False
+Saved 3750 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/mission_sim_pick.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+GUARD: grasp not established before walking
+STAGE pick completed True holding True PASS False

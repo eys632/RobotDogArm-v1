@@ -1,0 +1,18 @@
+0.01,0,0 exit=1
+GUARD: pickup support collision
+STAGE place completed False holding False PASS False
+-0.01,0,0 exit=0
+GUARD: completed
+STAGE place completed True holding False PASS True
+0,0.01,0 exit=1
+GUARD: pickup support collision
+STAGE place completed False holding False PASS False
+0,-0.01,0 exit=1
+GUARD: pickup support collision
+STAGE place completed False holding False PASS False
+0,0,0.01 exit=0
+GUARD: completed
+STAGE place completed True holding False PASS True
+0,0,-0.01 exit=0
+GUARD: completed
+STAGE place completed True holding False PASS True

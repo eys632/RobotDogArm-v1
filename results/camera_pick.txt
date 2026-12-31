@@ -1,0 +1,6 @@
+walk max error=0.0076m, min base height=0.2595m, bilateral fraction=1.000, support collision=False
+base dx=0.0000m, base height=0.2595m
+cube rise=0.0990m, center error=0.0076m, final L/R contacts=[1, 1], walk criterion=False
+Saved 3751 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/preplaced_guard_pick.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+GUARD: completed
+STAGE pick completed True holding True PASS True

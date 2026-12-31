@@ -1,0 +1,19 @@
+test_model_disagreement (test_request_guard.RequestGuardTests) ... ok
+test_supported (test_request_guard.RequestGuardTests) ... ok
+test_unsupported (test_request_guard.RequestGuardTests) ... ok
+test_allowed (test_prompt_stages.PlanTests) ... ok
+test_dispatch_is_bounded (test_prompt_stages.PlanTests) ... SIMULATION plan: pick -> carry
+Fixed known-pose scene and path; no perception or hardware control.
+ok
+test_fixture_preview_does_not_execute (test_prompt_stages.PlanTests) ... SIMULATION plan: pick
+Fixed known-pose scene and path; no perception or hardware control.
+ok
+test_rejects_malformed (test_prompt_stages.PlanTests) ... ok
+test_allowed_and_unsupported (test_prompt_demo.ValidationTests) ... ok
+test_reject_other_shapes (test_prompt_demo.ValidationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
+Preview only; use --run to execute.

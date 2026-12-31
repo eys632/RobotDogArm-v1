@@ -1,0 +1,21 @@
+known-pose IK [ 0.78294721 -0.7541944   0.79530445 -0.04033371] (0.00030910077882916043, 0.0007763420220926395)
+PREFLIGHT sampled path only; no clearance guarantee
+alignment 4.701999999999704 0.0016318176889655834 -0.000140128594945145
+PATH GOAL [1.066  0.478  0.4195] [1.06446098 0.47549862 0.41497907]
+PATH candidate 0.03 failure ('IK', 0.03, (0.004671333856554318, 0.0030585583851099607))
+PATH candidate 0.02 failure ('IK', 0.02, (0.0031862333802021416, 0.0007850146701001703))
+PATH candidate 0.01 failure None
+HIGH PLAN 0.01
+PATH GOAL [1.064  0.476  0.4195] [1.06228044 0.47300468 0.41765782]
+PATH candidate 0.03 failure ('IK', 0.03, (0.002648068031932216, 0.0010522604926474777))
+PATH candidate 0.02 failure None
+REPOSITION PLAN 0.02
+REPOSITION RESULT 0.0015286436532660208 0.0025351695385374476 0.0046822977618468055 [1.06355985 0.47362574 0.43872785]
+walk max error=0.0058m, min base height=0.2413m, bilateral fraction=0.990, support collision=False
+base dx=0.8479m, base height=0.2578m
+cube rise=-0.0756m, center error=0.0035m, final L/R contacts=[1, 1], walk criterion=True
+Saved 13001 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/place_reposition_v2_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.06355985 0.47362574 0.43872785] speed 0.0046822977618468055 on target False finger contact True PASS False
+PLACEMENT TRACE {'first_time': None, 'first_speed': None, 'pre_release': False, 'robot_hit': False, 'hit_names': None}
+GUARD: reposition diagnostic stop
+STAGE place completed False holding False PASS False

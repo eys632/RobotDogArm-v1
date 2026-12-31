@@ -1,0 +1,10 @@
+PICKUP HIT [('right_pad', 63), ('test_support', 65)] time 3.7519999999998084 site [0.2995807  0.32715502 0.37690805] cube [0.30884936 0.33056943 0.384213  ]
+ABORT 3.752 pickup support collision center error 0.01228529473390331
+walk max error=0.0000m, min base height=infm, bilateral fraction=0.000, support collision=True
+base dx=0.0000m, base height=0.2602m
+cube rise=0.0001m, center error=0.0124m, final L/R contacts=[1, 1], walk criterion=False
+Saved 1875 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/mission_sim_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [0.30884936 0.33056943 0.384213  ] speed 0.13316384151092714 on target False finger contact True PASS False
+PLACEMENT TRACE {'first_time': None, 'first_speed': None, 'pre_release': False, 'robot_hit': False, 'hit_names': None}
+GUARD: pickup support collision
+STAGE place completed False holding False PASS False

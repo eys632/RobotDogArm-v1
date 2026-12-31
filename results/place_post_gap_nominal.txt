@@ -1,0 +1,30 @@
+known-pose IK [ 0.8 -0.7  0.7  0. ] (0.0, 0.0)
+PREFLIGHT sampled path only; no clearance guarantee
+alignment 4.701999999999704 0.0021494772132604344 0.000486303487335046
+PATH GOAL [1.066  0.478  0.4195] [1.06452455 0.47542871 0.41544641]
+PATH candidate 0.03 failure None
+HIGH PLAN 0.03
+PATH GOAL [1.064  0.476  0.4195] [1.06232372 0.47314428 0.41633274]
+PATH candidate 0.03 failure None
+REPOSITION PLAN 0.03
+REPOSITION RESULT 0.0007890696084007498 0.004791090938107995 0.00022142219174054706 [1.06375929 0.47488197 0.44484741]
+PATH GOAL [1.064  0.476  0.4195] [1.06227447 0.47311375 0.42165857]
+PATH candidate 0.03 failure None
+WAYPOINTS [[ 0.80192905 -0.22935615  0.12009947  0.10877813]
+ [ 0.80267788 -0.20324877  0.04600986  0.15588699]
+ [ 0.80295925 -0.18515462  0.08285879  0.10405158]
+ [ 0.80323992 -0.20248213  0.19185682  0.01320368]]
+JOINT JUMPS [0.07408961 0.05183541 0.10899803]
+FINAL LOCAL CUBE [-0.00155649  0.00091683  0.02571682] QUAT [ 0.87127159 -0.00599203  0.0021531   0.4907599 ]
+FINAL SUPPORT CONTACT []
+FINAL PLANE GAP 0.0003592149653309888 HALF EXTENT 0.020357603021597774
+COUNTERFACTUAL CONTACT [(-6.925072113993144e-05, array([1.0610131 , 0.50222454, 0.39896538]))]
+POST REPLAN True 0.03
+walk max error=0.0055m, min base height=0.2413m, bilateral fraction=0.996, support collision=False
+base dx=0.8460m, base height=0.2578m
+cube rise=-0.0695m, center error=0.0040m, final L/R contacts=[1, 1], walk criterion=True
+Saved 13001 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/place_post_gap_probe_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.06375929 0.47488197 0.44484741] speed 0.00022142219174054706 on target False finger contact True PASS False
+PLACEMENT TRACE {'first_time': None, 'first_speed': None, 'pre_release': False, 'robot_hit': False, 'hit_names': None}
+GUARD: reposition diagnostic stop
+STAGE place completed False holding False PASS False

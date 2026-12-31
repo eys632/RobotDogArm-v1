@@ -1,0 +1,10 @@
+IK solution [ 8.00158573e-01  2.48725353e-02  1.04912687e-04 -2.46627099e-02] error (0.00015594878268139663, 0.0003147380608215615)
+PLACE IK [1.16191788 0.58850774 0.42691209] [1.16191788 0.58850774 0.40691209] (0.001738460204249657, 0.0008132810783178165) (0.0008205735876152262, 0.0005404682887674706)
+RELEASE True 5.302816246479466e-05 0.005074126958816253 [-5.07405539e-03  2.69499932e-05  2.58196339e-02] [0.03  0.014 0.005]
+walk max error=0.0126m, min base height=0.2415m, bilateral fraction=0.992, support collision=False
+base dx=1.0013m, base height=0.2578m
+cube rise=0.0417m, center error=0.0255m, final L/R contacts=[0, 0], walk criterion=True
+Saved 12001 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/feedback_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.16378033 0.5928669  0.41589224] speed 1.2734416314960497e-09 on target True finger contact False PASS True
+PLACEMENT TRACE {'first_time': 17.450000000001207, 'first_speed': 0.034655535069551366, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: completed

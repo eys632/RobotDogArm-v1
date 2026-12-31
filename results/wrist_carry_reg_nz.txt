@@ -1,0 +1,9 @@
+known-pose IK [ 0.80014675 -0.69926068  0.74824748 -0.04823907] (0.00015487089339743002, 0.0007477287197880864)
+PREFLIGHT sampled path only; no clearance guarantee
+alignment 4.701999999999704 0.0017512252047899857 -0.000607721020193526
+walk max error=0.0055m, min base height=0.2413m, bilateral fraction=0.983, support collision=False
+base dx=0.8474m, base height=0.2584m
+cube rise=0.0540m, center error=0.0052m, final L/R contacts=[1, 1], walk criterion=True
+Saved 7750 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/wrist_pi_carry_carry.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+GUARD: completed
+STAGE carry completed True holding True PASS True

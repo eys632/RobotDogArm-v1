@@ -1,0 +1,10 @@
+known-pose IK [ 0.81758932 -0.75254683  0.79201131 -0.0387178 ] (0.00029265229011564013, 0.0007466830818035411)
+EARLY CUBE ROBOT 0.10400000000000008 [(62, 'finger_left', 'left_pad', 64, 'test_cube', 'cube_geom', 0.00036857139067004286), (62, 'finger_left', 'left_pad', 64, 'test_cube', 'cube_geom', 0.0003559962772784458)]
+EARLY CUBE MOVED 0.2720000000000002 [-0.00668434  0.00682324  0.00334965]
+ABORT 2.0 preflight: IK failed at height 0.040: (0.06660241930973806, 0.41937618829405887)
+walk max error=0.0000m, min base height=infm, bilateral fraction=0.000, support collision=False
+base dx=0.0000m, base height=0.2605m
+cube rise=-0.4941m, center error=0.5494m, final L/R contacts=[0, 0], walk criterion=False
+Saved 1000 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/wrist_pi_early_diag_pick.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+GUARD: preflight: IK failed at height 0.040: (0.06660241930973806, 0.41937618829405887)
+STAGE pick completed False holding False PASS False

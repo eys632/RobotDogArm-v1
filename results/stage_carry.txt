@@ -1,0 +1,8 @@
+walk max error=0.0124m, min base height=0.2415m, bilateral fraction=0.992, support collision=False
+base dx=1.0029m, base height=0.2584m
+cube rise=0.0973m, center error=0.0120m, final L/R contacts=[1, 1], walk criterion=True
+Saved 6750 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/stage_carry.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.14952973 0.56174713 0.48147161] speed 0.013962928195222064 on target False finger contact True PASS False
+PLACEMENT TRACE {'first_time': None, 'first_speed': None, 'pre_release': False, 'robot_hit': False, 'hit_names': None}
+GUARD: completed
+STAGE carry completed True holding True PASS True

@@ -1,0 +1,30 @@
+px EXIT=0
+walk max error=0.0061m, min base height=0.2413m, bilateral fraction=0.996, support collision=False
+cube rise=0.0588m, center error=0.0059m, final L/R contacts=[1, 1], walk criterion=True
+GUARD: completed
+STAGE carry completed True holding True PASS True
+nx EXIT=0
+walk max error=0.0056m, min base height=0.2413m, bilateral fraction=0.990, support collision=False
+cube rise=0.0504m, center error=0.0051m, final L/R contacts=[1, 1], walk criterion=True
+GUARD: completed
+STAGE carry completed True holding True PASS True
+py EXIT=0
+walk max error=0.0063m, min base height=0.2413m, bilateral fraction=0.993, support collision=False
+cube rise=0.0589m, center error=0.0060m, final L/R contacts=[1, 1], walk criterion=True
+GUARD: completed
+STAGE carry completed True holding True PASS True
+ny EXIT=0
+walk max error=0.0058m, min base height=0.2413m, bilateral fraction=0.990, support collision=False
+cube rise=0.0505m, center error=0.0054m, final L/R contacts=[1, 1], walk criterion=True
+GUARD: completed
+STAGE carry completed True holding True PASS True
+pz EXIT=0
+walk max error=0.0047m, min base height=0.2413m, bilateral fraction=0.987, support collision=False
+cube rise=0.0531m, center error=0.0045m, final L/R contacts=[1, 1], walk criterion=True
+GUARD: completed
+STAGE carry completed True holding True PASS True
+nz EXIT=0
+walk max error=0.0055m, min base height=0.2413m, bilateral fraction=0.983, support collision=False
+cube rise=0.0540m, center error=0.0052m, final L/R contacts=[1, 1], walk criterion=True
+GUARD: completed
+STAGE carry completed True holding True PASS True

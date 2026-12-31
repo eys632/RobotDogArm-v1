@@ -1,0 +1,24 @@
+px 0.01,0,0 EXIT=0
+alignment 3.701999999999814 0.0012565822179022531 -0.03510110437261049
+GUARD: completed
+STAGE pick completed True holding True PASS True
+nx -0.01,0,0 EXIT=1
+ABORT 2.31 pickup support collision center error 0.04885613959080051
+GUARD: pickup support collision
+STAGE pick completed False holding False PASS False
+py 0,0.01,0 EXIT=1
+ABORT 2.192 pickup support collision center error 0.47787127592474143
+GUARD: pickup support collision
+STAGE pick completed False holding False PASS False
+ny 0,-0.01,0 EXIT=0
+alignment 3.701999999999814 0.00045512898865986194 0.030423294873474283
+GUARD: completed
+STAGE pick completed True holding True PASS True
+pz 0,0,0.01 EXIT=0
+alignment 3.701999999999814 0.0003805571455943254 -0.04192056676672451
+GUARD: completed
+STAGE pick completed True holding True PASS True
+nz 0,0,-0.01 EXIT=0
+alignment 3.701999999999814 0.0012149543495738448 0.04008475276978052
+GUARD: completed
+STAGE pick completed True holding True PASS True

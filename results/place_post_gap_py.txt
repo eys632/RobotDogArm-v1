@@ -1,0 +1,30 @@
+known-pose IK [ 0.81705279 -0.6458056   0.60469555  0.04033371] (0.0007101007236482594, 0.0007763420220926395)
+PREFLIGHT sampled path only; no clearance guarantee
+alignment 4.701999999999704 0.0028077292483181695 0.0008308858806658145
+PATH GOAL [1.066  0.478  0.4195] [1.06463977 0.47508486 0.41436983]
+PATH candidate 0.03 failure None
+HIGH PLAN 0.03
+PATH GOAL [1.064  0.476  0.4195] [1.06227618 0.47312579 0.41620161]
+PATH candidate 0.03 failure None
+REPOSITION PLAN 0.03
+REPOSITION RESULT 0.0016723878290947347 0.0062997482279296465 0.0004979548781649768 [1.06348281 0.47514082 0.44328058]
+PATH GOAL [1.064  0.476  0.4195] [1.06217707 0.47306452 0.42339553]
+PATH candidate 0.03 failure None
+WAYPOINTS [[ 0.77864769 -0.31058451  0.27997509  0.02984568]
+ [ 0.77856307 -0.29551024  0.21971501  0.07500145]
+ [ 0.77884336 -0.29530461  0.29300023  0.00361752]
+ [ 0.77912283 -0.28797133  0.35380248 -0.0647857 ]]
+JOINT JUMPS [0.06026008 0.07328522 0.06840322]
+FINAL LOCAL CUBE [-0.0027862   0.0010959   0.02556879] QUAT [ 8.73707392e-01 -4.43060026e-03 -4.81847199e-04  4.86431424e-01]
+FINAL SUPPORT CONTACT []
+FINAL PLANE GAP 0.0003359982331799863 HALF EXTENT 0.020232790446414014
+COUNTERFACTUAL CONTACT [(-7.014962271090135e-05, array([1.06063711, 0.50133194, 0.39896493]))]
+POST REPLAN True 0.03
+walk max error=0.0063m, min base height=0.2413m, bilateral fraction=0.993, support collision=False
+base dx=0.8439m, base height=0.2578m
+cube rise=-0.0710m, center error=0.0052m, final L/R contacts=[1, 1], walk criterion=True
+Saved 13001 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/place_post_gap_probe_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.06348281 0.47514082 0.44328058] speed 0.0004979548781649768 on target False finger contact True PASS False
+PLACEMENT TRACE {'first_time': None, 'first_speed': None, 'pre_release': False, 'robot_hit': False, 'hit_names': None}
+GUARD: reposition diagnostic stop
+STAGE place completed False holding False PASS False

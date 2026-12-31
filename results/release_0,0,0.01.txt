@@ -1,0 +1,8 @@
+RELEASE True 0.00013312415081987003 0.0048074500938609585 [-0.00480501  0.00015302  0.0253847 ] [0.03  0.014 0.005]
+walk max error=0.0211m, min base height=0.2415m, bilateral fraction=0.991, support collision=False
+base dx=1.0016m, base height=0.2580m
+cube rise=0.0217m, center error=0.0772m, final L/R contacts=[0, 0], walk criterion=True
+Saved 10501 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/release_place.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.16350114 0.59256445 0.41589224] speed 6.57677706693758e-10 on target True finger contact False PASS True
+PLACEMENT TRACE {'first_time': 18.028000000000887, 'first_speed': 0.04836421842928395, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: completed

@@ -1,0 +1,111 @@
+"""Contact-only grasp/lift smoke test; cube initialized on a narrow support."""
+import csv, time, argparse
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from contextlib import nullcontext
+import mujoco
+import mujoco.viewer
+import numpy as np
+from arm_demo import STAND, gait
+root = Path(__file__).resolve().parent
+folder = root / "model" / "unitree_go2"
+scene = ET.parse(folder / "gripper_scene.xml")
+world = ET.SubElement(scene.getroot(), "worldbody")
+body = ET.SubElement(world, "body", name="support_body", mocap="true", pos="0 0 0.1")
+ET.SubElement(body, "geom", name="test_support", type="box", size="0.03 0.014 0.005", rgba="0.4 0.4 0.4 1")
+scene.write(folder / "grasp_test_scene.xml", encoding="unicode")
+m = mujoco.MjModel.from_xml_path(str(folder / "grasp_test_scene.xml"))
+d = mujoco.MjData(m)
+mujoco.mj_resetDataKeyframe(m, d, 0)
+for name, pos in (("arm_yaw", 0.8), ("arm_shoulder", -0.4), ("arm_elbow", 0.4)):
+    d.qpos[m.joint(name).qposadr[0]] = pos
+d.ctrl[12:17] = [0.8, -0.4, 0.4, 0, 0]
+mujoco.mj_forward(m, d)
+cube_adr = m.joint("cube_free").qposadr[0]
+cube_vel = m.joint("cube_free").dofadr[0]
+site = m.site("grasp_center").id
+support = m.body("support_body").mocapid[0]
+cube = m.geom("cube_geom").id
+left = m.geom("left_pad").id
+right = m.geom("right_pad").id
+support_geom = m.geom("test_support").id
+robot_root = m.body_rootid[m.body("base").id]
+robot_geoms = set(np.flatnonzero(m.body_rootid[m.geom_bodyid] == robot_root))
+ap = argparse.ArgumentParser()
+ap.add_argument("--gui", action="store_true")
+args = ap.parse_args()
+view = mujoco.viewer.launch_passive(m, d) if args.gui else nullcontext()
+rows = []
+placed = False
+start_z = None
+walk_start_x = None
+stats = dict(steps=0, both=0, max_error=0.0, min_height=float("inf"), support_hit=False)
+start = time.monotonic()
+with view as viewer:
+    while d.time < 13.5 and (viewer is None or viewer.is_running()):
+        if d.time >= 2.0 and not placed:
+            probe = mujoco.MjData(m)
+            probe.qpos[:] = d.qpos
+            for name in ("arm_yaw", "arm_shoulder", "arm_elbow"):
+                probe.qpos[m.joint(name).qposadr[0]] = 0
+            probe.qpos[m.joint("arm_yaw").qposadr[0]] = 0.8
+            mujoco.mj_forward(m, probe)
+            p = probe.site_xpos[site].copy()
+            d.qpos[cube_adr:cube_adr+3] = p
+            mujoco.mju_mat2Quat(d.qpos[cube_adr+3:cube_adr+7], probe.site_xmat[site])
+            d.qvel[cube_vel:cube_vel+6] = 0
+            d.mocap_pos[support] = p + [0, 0, -0.025]
+            d.mocap_quat[support] = d.qpos[cube_adr+3:cube_adr+7]
+            mujoco.mj_forward(m, d)
+            start_z = p[2]
+            placed = True
+        if d.time >= 7.5 and walk_start_x is None:
+            walk_start_x = float(d.qpos[0])
+        target = STAND if d.time < 7.5 else gait(d.time - 7.5)
+        torque = 80.0 * (target - d.qpos[7:19]) - 2.0 * d.qvel[6:18]
+        d.ctrl[:12] = np.clip(torque, m.actuator_ctrlrange[:12,0], m.actuator_ctrlrange[:12,1])
+        lower = np.clip((d.time - 2.0) / 1.5, 0, 1)
+        lift = np.clip((d.time - 4.6) / 1.5, 0, 1)
+        angle = 0.4 * (1 - lower) + 0.7 * lift + 0.14 * lower * (1 - lift)
+        close = 0.026 if d.time >= 3.7 else 0
+        d.ctrl[12:17] = [0.8, -angle, angle, close, close]
+        mujoco.mj_step(m, d)
+        contacts = [{c.geom1, c.geom2} for c in d.contact[:d.ncon]]
+        lc = {left, cube} in contacts
+        rc = {right, cube} in contacts
+        if d.time >= 7.5:
+            stats["steps"] += 1
+            stats["both"] += int(lc and rc)
+            err = np.linalg.norm(d.qpos[cube_adr:cube_adr+3] - d.site_xpos[site])
+            stats["max_error"] = max(stats["max_error"], float(err))
+            stats["min_height"] = min(stats["min_height"], float(d.qpos[2]))
+            hits = [pair for pair in contacts if support_geom in pair and pair & robot_geoms]
+            if hits and not stats["support_hit"]:
+                print("First support collision at", round(d.time, 3), [(m.geom(i).name, int(i)) for i in hits[0]])
+            stats["support_hit"] |= bool(hits)
+        if placed:
+            rows.append([d.time, *d.qpos[cube_adr:cube_adr+3], *d.site_xpos[site], int(lc), int(rc), *d.qpos[:3]])
+        if viewer is not None:
+            viewer.cam.lookat[:] = [d.qpos[0] + 0.2, d.qpos[1], 0.3]
+            viewer.sync()
+            delay = start + d.time - time.monotonic()
+            if delay > 0:
+                time.sleep(delay)
+out = root / "results" / "carry_side_high.csv"
+out.parent.mkdir(exist_ok=True)
+with out.open("w", newline="") as f:
+    w = csv.writer(f)
+    w.writerow(["time", "cube_x", "cube_y", "cube_z", "site_x", "site_y", "site_z", "left_contact", "right_contact", "base_x", "base_y", "base_z"])
+    w.writerows(rows)
+if not rows:
+    raise RuntimeError("Test ended before setup")
+last = rows[-1]
+rise = last[3] - start_z
+distance = np.linalg.norm(np.array(last[1:4]) - np.array(last[4:7]))
+dx = float(d.qpos[0]) - walk_start_x if walk_start_x is not None else 0
+fraction = stats["both"] / max(1, stats["steps"])
+success = dx > 0.3 and stats["min_height"] > 0.2 and stats["max_error"] < 0.05 and fraction > 0.7 and not stats["support_hit"]
+print(f"walk max error={stats['max_error']:.4f}m, min base height={stats['min_height']:.4f}m, bilateral fraction={fraction:.3f}, support collision={stats['support_hit']}")
+print(f"base dx={dx:.4f}m, base height={d.qpos[2]:.4f}m")
+print(f"cube rise={rise:.4f}m, center error={distance:.4f}m, final L/R contacts={last[7:9]}, PASS={success}")
+print(f"Saved {len(rows)} samples to {out}; known-pose setup; scripted approach and open-loop gait, no visual perception.")

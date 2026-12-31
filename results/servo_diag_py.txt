@@ -1,0 +1,9 @@
+known-pose IK [ 0.81704974 -0.64544172  0.61264614] 0.0006303533379120397
+SUPPORT HIT 2.19199999999998 [['right_pad', 'test_support']]
+ABORT 2.192 pickup support collision center error 0.47787127592474143
+walk max error=0.0000m, min base height=infm, bilateral fraction=0.000, support collision=True
+base dx=0.0000m, base height=0.2606m
+cube rise=-0.4941m, center error=0.4790m, final L/R contacts=[0, 0], walk criterion=False
+Saved 1095 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/servo_diag_pick.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+GUARD: pickup support collision
+STAGE pick completed False holding False PASS False

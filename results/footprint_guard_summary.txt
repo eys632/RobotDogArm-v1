@@ -1,0 +1,23 @@
+OFFSET=0,0,0
+IK solution [0.8 0.  0. ] error 0.0
+RELEASE True 0.00014419257460186388 0.006082268003241759 [-0.00606398  0.00047137  0.02501057] [0.03  0.014 0.005]
+walk max error=0.0124m, min base height=0.2415m, bilateral fraction=0.992, support collision=False
+base dx=1.0016m, base height=0.2580m
+cube rise=0.0317m, center error=0.0764m, final L/R contacts=[0, 0], walk criterion=True
+Saved 10501 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/ik_release.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.16259533 0.59124584 0.41589217] speed 5.115239498383028e-09 on target True finger contact False PASS True
+PLACEMENT TRACE {'first_time': 17.850000000000986, 'first_speed': 0.051802008957636994, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: completed
+EXIT=0
+OFFSET=-0.03,0,0
+IK solution [ 0.84959658  0.34804775 -0.6194976 ] error 0.0009942759854414088
+RELEASE True 0.0009099251240320826 0.027388076063385686 [-0.02088636  0.01771628  0.02695494] [0.03  0.014 0.005]
+ABORT 19.5 release precondition failed True 0.0009099251240320826 0.027388076063385686
+walk max error=0.0260m, min base height=0.2415m, bilateral fraction=1.000, support collision=False
+base dx=1.0008m, base height=0.2584m
+cube rise=0.0338m, center error=0.0157m, final L/R contacts=[1, 1], walk criterion=True
+Saved 8750 samples to /mnt/c/Users/user/Documents/Skydive/RobotDogArm/results/ik_release.csv; known-pose setup; scripted approach and open-loop gait, no visual perception.
+PLACE position [1.14056507 0.58362903 0.41795494] speed 0.0009099251240320826 on target True finger contact True PASS False
+PLACEMENT TRACE {'first_time': 17.206000000001342, 'first_speed': 0.052306428043840565, 'pre_release': True, 'robot_hit': False, 'hit_names': None}
+GUARD: release precondition failed
+EXIT=1

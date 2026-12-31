@@ -1,0 +1,18 @@
+0,0,0 exit=0
+GUARD: completed
+STAGE place completed True holding False PASS True
+0.01,0,0 exit=1
+PICKUP HIT [('right_pad', 63), ('test_support', 65)] time 3.7499999999998086 site [0.29845113 0.32632498 0.38894763] cube [0.30864499 0.33079907 0.38417068]
+ABORT 3.75 pickup support collision center error 0.012114109891875476
+GUARD: pickup support collision
+STAGE place completed False holding False PASS False
+0,0.01,0 exit=1
+PICKUP HIT [('left_pad', 62), ('test_support', 65)] time 3.7519999999998084 site [0.29713132 0.32761134 0.38895031] cube [0.30191048 0.33765496 0.38422549]
+ABORT 3.752 pickup support collision center error 0.012084638711501164
+GUARD: pickup support collision
+STAGE place completed False holding False PASS False
+0,-0.01,0 exit=1
+PICKUP HIT [('right_pad', 63), ('test_support', 65)] time 3.755999999999808 site [0.29866585 0.32612068 0.38896552] cube [0.29834698 0.32106728 0.3841578 ]
+ABORT 3.756 pickup support collision center error 0.006982318285831708
+GUARD: pickup support collision
+STAGE place completed False holding False PASS False
